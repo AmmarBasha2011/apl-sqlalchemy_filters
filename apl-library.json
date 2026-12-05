@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_filters",
+  "package": "sqlalchemy-filters",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_filters — مكتبة sqlalchemy_filters للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_filters للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_filters.",
+  "entry": "sqlalchemy_filters_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-filters"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_filters"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_filters"
+}
